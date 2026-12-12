@@ -1,3 +1,5 @@
+[![](https://shields.kaki87.net/github/stars/zt64/aliucord-plugins?label=upstream)](https://github.com/zt64/aliucord-plugins)
+
 [![](https://shields.kaki87.net/badge/github.com-main-blue?style=flat&logo=github)](https://github.com/VibedByKaKi/zt64-aliucord-plugins)
 [![](https://shields.kaki87.net/github/stars/VibedByKaKi/zt64-aliucord-plugins)](https://github.com/VibedByKaKi/zt64-aliucord-plugins)
 
@@ -6,12 +8,16 @@
 
 # zt64's Aliucord Plugins, AI-augmented
 
-Original `README.md` :
+Fork of [zt64's Aliucord plugins](https://github.com/zt64/aliucord-plugins) with AI-assisted plugin changes.
+
+[![](assets/get-it-on-github.png)](https://github.com/VibedByKaKi/zt64-aliucord-plugins/releases)
+
+The upstream project README stays in [README.md](../README.md) at the repository root, and `main` follows upstream. Original `README.md` :
 - [on `main` branch synced with upstream](https://github.com/VibedByKaKi/zt64-aliucord-plugins/blob/main/README.md) ;
 - [on `dev` branch at fork time](https://github.com/VibedByKaKi/zt64-aliucord-plugins/blob/e25b9b12c60571e07cb742e52862a1aa247a913a/README.md) ;
 - [on upstream `main` branch](https://github.com/zt64/aliucord-plugins/blob/main/README.md).
 
-## Exclusive features
+## What this fork changes
 
 ### DMCategories enhancements
 
